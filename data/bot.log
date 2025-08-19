@@ -1,0 +1,178 @@
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: dd0391d3f3ce3dfc9c7240a86b443ffe).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 74ee0f6d5c43d4351154f7229c6b2d44).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 3bf4b2aa743baf98d68f9903885bd70d).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: c4d1d929d52a01e5d1b56cb62779abc7).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 30b970304fb8a70d0f89a2604f99a9e8).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: b0f5470151b60789a7e3d2dc882d7c9f).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 436ce3f93a2fe1d63a17e56997e3f0b5).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 4c289856702edff8130c07fb12b93bcb).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+ERROR:discord.client:Ignoring exception in on_message
+Traceback (most recent call last):
+  File "C:\Users\alexf\AppData\Roaming\Python\Python312\site-packages\discord\client.py", line 441, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\Users\alexf\source\repos\lonely-fans-bot\bot.py", line 28, in on_message
+    await handle_message(message)
+  File "C:\Users\alexf\source\repos\lonely-fans-bot\message_handler.py", line 74, in handle_message
+    update_tracking(content)
+  File "C:\Users\alexf\source\repos\lonely-fans-bot\message_handler.py", line 49, in update_tracking
+    new_bigrams = [ng for ng in get_ngrams(filtered_words, 2) if any(n in PLAYER_LAST_NAMES for n in ng.split())]
+                                                                                                     ^^^^^^^^
+AttributeError: 'list' object has no attribute 'split'
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 6df7b425657fec7d234e73f915b1639c).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 899510e88053520f6b2944a419841236).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: f53b503fab232db51d130d45880e1d86).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 27eb5b732163dbffa7d60c7b6ab0e993).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+ERROR:discord.client:Ignoring exception in on_message
+Traceback (most recent call last):
+  File "C:\Users\alexf\AppData\Roaming\Python\Python312\site-packages\discord\client.py", line 441, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\Users\alexf\source\repos\lonely-fans-bot\bot.py", line 28, in on_message
+    await handle_message(message)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: handle_message() missing 1 required positional argument: 'mentioned_names'
+ERROR:discord.client:Ignoring exception in on_message
+Traceback (most recent call last):
+  File "C:\Users\alexf\AppData\Roaming\Python\Python312\site-packages\discord\client.py", line 441, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\Users\alexf\source\repos\lonely-fans-bot\bot.py", line 28, in on_message
+    await handle_message(message)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: handle_message() missing 1 required positional argument: 'mentioned_names'
+ERROR:discord.client:Ignoring exception in on_message
+Traceback (most recent call last):
+  File "C:\Users\alexf\AppData\Roaming\Python\Python312\site-packages\discord\client.py", line 441, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\Users\alexf\source\repos\lonely-fans-bot\bot.py", line 28, in on_message
+    await handle_message(message)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: handle_message() missing 1 required positional argument: 'mentioned_names'
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 88c5cc4fce05b83479c31bdef0887c35).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+ERROR:discord.client:Ignoring exception in on_message
+Traceback (most recent call last):
+  File "C:\Users\alexf\AppData\Roaming\Python\Python312\site-packages\discord\client.py", line 441, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\Users\alexf\source\repos\lonely-fans-bot\bot.py", line 28, in on_message
+    await handle_message(message)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: handle_message() missing 1 required positional argument: 'mentioned_names'
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 00477231d688edee6812263a7d8a5106).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+ERROR:discord.client:Ignoring exception in on_message
+Traceback (most recent call last):
+  File "C:\Users\alexf\AppData\Roaming\Python\Python312\site-packages\discord\client.py", line 441, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\Users\alexf\source\repos\lonely-fans-bot\bot.py", line 28, in on_message
+    await handle_message(message)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: handle_message() missing 1 required positional argument: 'mentioned_names'
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 7b6ff3385b3aff6472dcc936eee4531c).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: d3c107b16a01fd3d65ff8b750e445cc9).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: ac73e4cc4ff38c09541eea70a7ac05a2).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 1ed2218897b8b348d99db6470d88bf7f).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+ERROR:discord.client:Ignoring exception in on_message
+Traceback (most recent call last):
+  File "C:\Users\alexf\AppData\Roaming\Python\Python312\site-packages\discord\client.py", line 441, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\Users\alexf\source\repos\lonely-fans-bot\bot.py", line 28, in on_message
+    await handle_message(message)
+  File "C:\Users\alexf\source\repos\lonely-fans-bot\message_handler.py", line 51, in handle_message
+    if os.getenv("REBUILD_ON_MESSAGE") == "true":
+       ^^
+UnboundLocalError: cannot access local variable 'os' where it is not associated with a value
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: a8ba033b5e6ed9aa8b63c07012994205).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+ERROR:discord.client:Ignoring exception in on_message
+Traceback (most recent call last):
+  File "C:\Users\alexf\AppData\Roaming\Python\Python312\site-packages\discord\client.py", line 441, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\Users\alexf\source\repos\lonely-fans-bot\bot.py", line 28, in on_message
+    await handle_message(message)
+  File "C:\Users\alexf\source\repos\lonely-fans-bot\message_handler.py", line 54, in handle_message
+    rebuild_counters.run()
+    ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'rebuild_counters' has no attribute 'run'
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 4319c2c2c14cee3643bcaf0a41699172).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 8b097c066a567b5fad73cfabae02a4cd).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 22c54b72170ca1c72b58e794b795d481).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+INFO:discord.gateway:Shard ID None has successfully RESUMED session 22c54b72170ca1c72b58e794b795d481.
+INFO:discord.gateway:Shard ID None has successfully RESUMED session 22c54b72170ca1c72b58e794b795d481.
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 45bb8b3f65c5394c95851eb0250b3164).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 0399cb1f7ba080e4af8a933bc332777e).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 5a109c89681cb03febcde984e4e418b2).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 3c6b88e4730b5c7a66589ae61874d818).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: ff9c745f62390977634b0278d57166e5).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+INFO:discord.client:logging in using static token
+INFO:waitress:Serving on http://0.0.0.0:5000
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 0ccb12ac81e60c59e0540ab575184733).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+INFO:discord.client:logging in using static token
+INFO:waitress:Serving on http://0.0.0.0:5000
+INFO:discord.client:logging in using static token
+INFO:waitress:Serving on http://0.0.0.0:5000
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 0e81e3e08041e1b7443e1740df619621).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+INFO:discord.client:logging in using static token
+INFO:waitress:Serving on http://0.0.0.0:5000
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 3ad8443485ac49733ee992d741443b8f).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+INFO:discord.client:logging in using static token
+INFO:waitress:Serving on http://0.0.0.0:5000
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 0b97aa746b391ce0087e50dce588d429).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901
+INFO:discord.client:logging in using static token
+INFO:waitress:Serving on http://0.0.0.0:5000
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 677b6f51a2e51c67f556d30468432ef7).
+INFO:root:Bot logged in as LonelyFans_SimSN#2901

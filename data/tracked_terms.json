@@ -1,0 +1,11 @@
+{
+  "unigrams": {
+    "test": 1,
+    "chunky": 1,
+    "nuno": 1
+  },
+  "bigrams": {
+    "chunky nuno": 1
+  },
+  "trigrams": {}
+}
